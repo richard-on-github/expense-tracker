@@ -1,0 +1,16 @@
+# node
+node_modules/
+npm-debug.log
+
+# Expo / React Native
+.expo/
+.expo-shared/
+android/
+ios/
+
+# VSCode
+.vscode/
+
+# environment
+.env
+.env.local
